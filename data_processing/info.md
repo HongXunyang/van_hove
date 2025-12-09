@@ -1,0 +1,1 @@
+Scripts for processing the raw data are stored in the `data` folder.
